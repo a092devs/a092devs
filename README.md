@@ -10,4 +10,4 @@ I like exploring Android, customizing how everyday apps behave, and building sma
 
 ## Links
 
-[Telegram](https://t.me/a092devs) · [LinkedIn](https://www.linkedin.com/in/a092devs) · [Support](https://paypal.me/a092devs) · [All Repositories](https://github.com/a092devs?tab=repositories)
+[Telegram](https://t.me/a092devs) · [LinkedIn](https://www.linkedin.com/in/a092devs) · [Support (PayPal)](https://paypal.me/a092devs) · UPI: `a092devs@ybl` · [All Repositories](https://github.com/a092devs?tab=repositories)
